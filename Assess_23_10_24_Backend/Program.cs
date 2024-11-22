@@ -1,4 +1,11 @@
 
+using App.Core;
+using Infrastructure;
+using Microsoft.AspNetCore.Builder;
+using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Hosting;
+using ValidatorsAndExceptionFilter.Filters;
+
 namespace Assess_23_10_24_Backend
 {
     public class Program
@@ -7,9 +14,18 @@ namespace Assess_23_10_24_Backend
         {
             var builder = WebApplication.CreateBuilder(args);
 
-            // Add services to the container.
+            var configuration = builder.Configuration;
 
-            builder.Services.AddControllers();
+            // Add services to the container.
+            //builder.Services.AddInfrastructure(configuration);
+            builder.Services.AddInfrastructure(configuration);
+            builder.Services.AddApplication();
+
+            //builder.Services.AddControllers();
+            builder.Services.AddControllers(options =>
+            {
+                options.Filters.Add<AppExceptionFilterAttribute>();
+            });
             // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
             builder.Services.AddEndpointsApiExplorer();
             builder.Services.AddSwaggerGen();
