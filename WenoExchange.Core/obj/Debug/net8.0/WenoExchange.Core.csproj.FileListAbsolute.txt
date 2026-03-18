@@ -1,0 +1,16 @@
+D:\Persoanl_Project\WenoPOC\WeonoExchangeBackend\WenoExchange.Core\bin\Debug\net8.0\WenoExchange.Core.deps.json
+D:\Persoanl_Project\WenoPOC\WeonoExchangeBackend\WenoExchange.Core\bin\Debug\net8.0\WenoExchange.Core.dll
+D:\Persoanl_Project\WenoPOC\WeonoExchangeBackend\WenoExchange.Core\bin\Debug\net8.0\WenoExchange.Core.pdb
+D:\Persoanl_Project\WenoPOC\WeonoExchangeBackend\WenoExchange.Core\bin\Debug\net8.0\WenoExchange.Domain.dll
+D:\Persoanl_Project\WenoPOC\WeonoExchangeBackend\WenoExchange.Core\bin\Debug\net8.0\WenoExchange.Domain.pdb
+D:\Persoanl_Project\WenoPOC\WeonoExchangeBackend\WenoExchange.Core\obj\Debug\net8.0\WenoExchange.Core.csproj.AssemblyReference.cache
+D:\Persoanl_Project\WenoPOC\WeonoExchangeBackend\WenoExchange.Core\obj\Debug\net8.0\WenoExchange.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Persoanl_Project\WenoPOC\WeonoExchangeBackend\WenoExchange.Core\obj\Debug\net8.0\WenoExchange.Core.AssemblyInfoInputs.cache
+D:\Persoanl_Project\WenoPOC\WeonoExchangeBackend\WenoExchange.Core\obj\Debug\net8.0\WenoExchange.Core.AssemblyInfo.cs
+D:\Persoanl_Project\WenoPOC\WeonoExchangeBackend\WenoExchange.Core\obj\Debug\net8.0\WenoExchange.Core.csproj.CoreCompileInputs.cache
+D:\Persoanl_Project\WenoPOC\WeonoExchangeBackend\WenoExchange.Core\obj\Debug\net8.0\WenoExchange.Core.sourcelink.json
+D:\Persoanl_Project\WenoPOC\WeonoExchangeBackend\WenoExchange.Core\obj\Debug\net8.0\WenoExch.3C6C2003.Up2Date
+D:\Persoanl_Project\WenoPOC\WeonoExchangeBackend\WenoExchange.Core\obj\Debug\net8.0\WenoExchange.Core.dll
+D:\Persoanl_Project\WenoPOC\WeonoExchangeBackend\WenoExchange.Core\obj\Debug\net8.0\refint\WenoExchange.Core.dll
+D:\Persoanl_Project\WenoPOC\WeonoExchangeBackend\WenoExchange.Core\obj\Debug\net8.0\WenoExchange.Core.pdb
+D:\Persoanl_Project\WenoPOC\WeonoExchangeBackend\WenoExchange.Core\obj\Debug\net8.0\ref\WenoExchange.Core.dll
